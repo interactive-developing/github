@@ -20,6 +20,6 @@ Vi udvikler og vedligeholder WordPress-sites for virksomheder og webbureauer i h
 ## Kontakt
 
 - Web: [intdev.dk](https://intdev.dk/) · [Kontakt](https://intdev.dk/kontakt/)
-- E-mail: EMAIL_HER
+- E-mail: mhj@intdev.dk
 - Telefon: +45 60 63 06 45
 - Højskolevej 6, Snoghøj, 7000 Fredericia · CVR 31364000
