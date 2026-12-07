@@ -15,11 +15,11 @@ Vi udvikler og vedligeholder WordPress-sites for virksomheder og webbureauer i h
 
 ## Open source
 
-- [agent-ready-toolkit](https://github.com/intdev/agent-ready-toolkit) – WordPress-plugin, der supplerer Elementor Agent Ready og Yoast SEO
+- [Agent Ready Toolkit](https://github.com/interactive-developing/Agent-Ready-Toolkit) – WordPress-plugin, der gør sites klar til AI-agenter. Virker med og uden Elementor Pro, Yoast SEO og Rank Math. [Læs mere](https://intdev.dk/agent-ready/)
 
 ## Kontakt
 
 - Web: [intdev.dk](https://intdev.dk/) · [Kontakt](https://intdev.dk/kontakt/)
-- E-mail: mhj@intdev.dk
+- E-mail: EMAIL_HER
 - Telefon: +45 60 63 06 45
 - Højskolevej 6, Snoghøj, 7000 Fredericia · CVR 31364000
